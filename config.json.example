@@ -1,0 +1,6 @@
+{
+  "phpipam_url": "https://ipam.example.com/",
+  "phpipam_app_id": "your_app_id_here",
+  "phpipam_app_code": "your_app_code_token_here",
+  "verify_ssl": true
+}
